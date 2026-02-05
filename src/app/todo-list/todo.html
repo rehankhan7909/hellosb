@@ -1,0 +1,15 @@
+<h1>TODO LIST</h1>
+
+<input  [(ngModel)]="task" type="text" name="" id="" placeholder="eneter tasks">
+<button (click)="addtask()">ADD Task</button> 
+
+
+<!-- using for loop for display task -->
+@for (t of tasklist; track t.id) {
+    <ul class="list">
+        <li>{{t.id}}</li>
+        <li>{{t.task}}</li>
+        <button (click)="habdledelete(t.id)"> Delete</button>
+        
+    </ul>
+}

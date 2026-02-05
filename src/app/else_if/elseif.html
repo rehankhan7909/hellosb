@@ -1,0 +1,23 @@
+<h1>Else If | Control flow</h1>
+
+<button (click)="handle(1)">Red</button>
+<button (click)="handle(2)">green</button>
+<button (click)="handle(3)">brawn</button>
+<button (click)="handle(4)">other</button>
+<input type="text" placeholder="enetrr value" (input)="handleinput($event)">
+
+
+@if (color ==1) {
+<div style="width: 100px; height: 100px; background-color: brown;"></div>
+}
+
+@else if (color==2) {
+<div style="width: 100px; height: 100px; background-color: rgb(42, 165, 104);"></div>
+}
+
+@else if (color==3) {
+<div style="width: 100px; height: 100px; background-color: rgb(56, 6, 6);"></div>
+}
+@else {
+<div style="width: 100px; height: 100px; background-color: rgb(114, 42, 165);"></div>
+}

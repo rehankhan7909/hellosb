@@ -1,0 +1,19 @@
+  <h1><p>ifelse works!</p></h1>
+<button (click)="hide()">Hide</button>
+<button (click)="show()">show</button>
+<button (click)="toggle()">toggle</button>
+  @if(display)
+  {
+  <div style="width: 100px; height: 100px; background-color: green;"></div>
+  }
+
+  <hr>
+  
+  <button (click)="toggletwodiv()">{{toggletwo? 'show red div': 'show yellow div'}}</button>
+
+  @if (toggletwo) {
+    <div style="background-color: yellow; width: 100px; height: 100px;"></div>
+  }@else {
+        <div style="background-color: rgb(255, 0, 81); width: 100px; height: 100px;"></div>
+
+  }

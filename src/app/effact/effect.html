@@ -1,0 +1,31 @@
+<hr>
+<h1>Effect in Angular</h1>
+<!-- 
+<h1>{{username()}}</h1>
+<button (click)="username.set('khan')">click </button> -->
+
+
+<h1>{{count()}}</h1>
+<button (click)="toggleeffect()">udatenumber</button>
+
+@if(displayheading) {
+<h1 style="background-color: chartreuse;" >hello</h1>
+} 
+
+
+@for (user of users; track user ; let i=$index) {
+    <!-- @if ($first || $last) {
+<h1 style="color: red;">this is our {{i+1}} user name is {{user}}</h1>
+    }@else {
+        <h1>this is our {{i+1}} user name is {{user}}</h1>
+    }
+     -->
+     @if ($odd) {
+<h1 style="color: red;">this is our {{i}} user name is {{user}}</h1>
+    }@if($even){
+        <h1 style="color: aqua;">this is our {{i}} user name is {{user}}</h1>
+    }    
+}
+ <!-- two way binding code  -->
+     <input [(ngModel)]="name" type="text" placeholder="enetr name">
+     <h1>{{name}}</h1>

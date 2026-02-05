@@ -1,0 +1,31 @@
+<h1>Switch case</h1>
+
+<button (click)="handlecolor('red')">Red</button>
+<button (click)="handlecolor('green')">green</button>
+<button (click)="handlecolor('brawn')">brawn</button>
+<button (click)="handlecolor('other')">other</button>
+
+<input type="text" placeholder="enetr the color name"(input)="changecolor($event)">
+
+@switch (color) {
+   @case ('red') {
+    <h1 style="background-color: red;"> Red</h1>
+   } @case ('green') {
+    <h1 style="background-color: rgb(0, 255, 115);"> green</h1>
+   }
+    @case ('brawn') {
+    <h1 style="background-color: rgb(85, 39, 39);"> brwon</h1>
+   }
+    @case (' other') {
+    <h1 style="background-color: rgb(7, 7, 7);"> other</h1>
+   }
+   @default {
+        <h1 style="background-color: rgb(16, 14, 14); color: aliceblue;" > no color match
+
+        </h1>
+
+   }
+
+}
+
+
